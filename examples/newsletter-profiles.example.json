@@ -1,0 +1,9 @@
+[
+  {
+    "match": "examplenewsletter\\.com|^EXN\\d+",
+    "name": "The Example Newsletter",
+    "author": "A. Writer",
+    "title_intro": "Today's Example Newsletter is titled, {title}.",
+    "voice": "british-male-a-trim17"
+  }
+]

@@ -1,0 +1,4 @@
+#!/bin/bash
+# Launcher: run the pipeline CLI from its venv regardless of the caller's cwd.
+P="$(cd "$(dirname "$(readlink -f "$0")")/.." && pwd)"
+cd "$P" && exec "$P/.venv/bin/python" -m emailtopod.cli "$@"

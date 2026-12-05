@@ -1,0 +1,11 @@
+{
+  "production_voice": "british-male-a-trim17",
+  "prefill_mode": "graph (--fast-all)",
+  "approved_by": "KJ4PRT",
+  "approved_on": "2026-09-29",
+  "history": [
+    "Voice A (calm British male, designed from a text description, not cloned from anyone) chosen over B (American male) and C (female) in an audition.",
+    "Reference A/B test: full 38.7 s reference with eager prefill vs a 17 s trim with the full fast path. The trim won -> trim17 + graph.",
+    "Kept separate from voice.json so approval notes don't change the measured configuration fingerprint."
+  ]
+}

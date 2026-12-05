@@ -1,0 +1,17 @@
+{
+  "schema": "emailtopod.voice",
+  "schema_version": 1,
+  "voice_id": "british-male-a-trim17",
+  "approved_by": "KJ4PRT",
+  "approved_on": "2026-09-29",
+  "how_made": "Breeze-TTS-2 voice design (no reference) from instruction.txt, seed 42, CFG 4.0, temp 0.9, top-k 50, top-p 1.0, repetition_penalty 1.1, --fast-all",
+  "model": "BreezeBlue/Breeze-TTS-2@3e28c5151381a722f1d8661b4118c298caa77aa4",
+  "runtime": "emailtopod-breeze:1 (vendor breeze-tts 008f7690)",
+  "reference_wav_sha256": "88c25177cb183b93ad0aba7d0eb65c794bacea97c474a1b93490750008bebc8e",
+  "reference_text_sha256": "970d9e22247fa182542990e0545a17ae2bb4c930b4ef5292e5abc228cefd5e7c",
+  "instruction_sha256": "f148ee31daf2977a300e487c22d2bd22691d1a65963acbc3bb8c652a7a232c78",
+  "reference_duration_s": 16.96,
+  "reference_screening": "pending: verify with Whisper + Parakeet in load test",
+  "note": "Trimmed variant for the A/B test; transcript is the first 3 sentences of british-male-a reference.txt.",
+  "derived_from": "british-male-a reference.wav sha256 0b751e6c5d49fad6ca939f2efc0683a735fdb3497d699aa1fe1e2e83b80ee061, first 3 sentences, cut at 16.96 s (pause between 'protein.' end 16.72 s and next word 17.20 s per Parakeet), 50 ms fade-out"
+}

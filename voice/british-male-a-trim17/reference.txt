@@ -1,0 +1,1 @@
+To understand why, we need to start with some very basic biology. DNA is essentially the long-term information store of life. A gene is a region of DNA containing instructions that can ultimately be used to make something functional, often a protein.

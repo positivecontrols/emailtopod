@@ -1,0 +1,16 @@
+{
+  "schema": "emailtopod.voice",
+  "schema_version": 1,
+  "voice_id": "british-male-a",
+  "approved_by": "KJ4PRT",
+  "approved_on": "2026-09-29",
+  "how_made": "Breeze-TTS-2 voice design (no reference) from instruction.txt, seed 42, CFG 4.0, temp 0.9, top-k 50, top-p 1.0, repetition_penalty 1.1, --fast-all",
+  "model": "BreezeBlue/Breeze-TTS-2@3e28c5151381a722f1d8661b4118c298caa77aa4",
+  "runtime": "emailtopod-breeze:1 (vendor breeze-tts 008f7690)",
+  "reference_wav_sha256": "0b751e6c5d49fad6ca939f2efc0683a735fdb3497d699aa1fe1e2e83b80ee061",
+  "reference_text_sha256": "52736cc4c6ce769ebb306b8448275c2903226ab907f09a6fe4faeb04beeb9e1e",
+  "instruction_sha256": "f148ee31daf2977a300e487c22d2bd22691d1a65963acbc3bb8c652a7a232c78",
+  "reference_duration_s": 38.7,
+  "reference_screening": "Whisper large-v3-turbo long-form: 94/94 words match reference.txt",
+  "note": "reference.txt contains one pronunciation edit vs the email: 'DNA \u2192 RNA \u2192 protein' -> 'DNA to RNA to protein'; it is the exact transcript of the audio."
+}
